@@ -6,7 +6,7 @@ Experimental engineering data-reduction and uncertainty-propagation toolkit in P
 
 ## Synthetic Demo Data Notice
 
-All datasets under `data/synthetic/` and all figures in `figures/` are generated from **synthetic demonstration data** created by `python/run_synthetic_demos.py`. No raw laboratory team data, lab photos, or course documents are included in this repository.
+All datasets under `data/synthetic/` and all figures in `figures/` are generated from **synthetic demonstration data** created by `python/run_synthetic_demos.py`. No raw laboratory team data, lab photos, or external lab documents are included in this repository.
 
 ## Modules & Methods
 
