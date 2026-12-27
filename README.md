@@ -1,5 +1,7 @@
 # Lab Data Reduction
 
+[![Verify](https://github.com/Dnic101/lab-data-reduction/actions/workflows/verify.yml/badge.svg)](https://github.com/Dnic101/lab-data-reduction/actions/workflows/verify.yml)
+
 Experimental engineering data-reduction and uncertainty-propagation toolkit in Python and MATLAB covering static-fire rocket thrust curves, temperature sensor calibration, falling-ball viscometry, and cantilever beam strain gages.
 
 ## Synthetic Demo Data Notice
